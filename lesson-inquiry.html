@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Submit a lesson inquiry for private tennis coaching or hitting sessions with Miyagawa Tennis.">
+    <title>Lesson Inquiry | Miyagawa Tennis</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="top-bar">Private coaching, hitting sessions, and stringing on Oahu</div>
+    <header class="site-header" id="top">
+      <a class="brand" href="index.html" aria-label="Miyagawa Tennis home">Miyagawa Tennis</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="highlights.html">Highlights</a>
+        <a href="gear.html">Gear</a>
+        <a href="partnerships.html">PR</a>
+        <a class="nav-cta" href="lesson-inquiry.html" aria-current="page">Lesson Inquiry</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Lesson Inquiry</p>
+        <h1>Start with a simple inquiry.</h1>
+      </section>
+
+      <section class="section inquiry-section">
+        <div class="section-copy">
+          <p>This form is designed for parents looking for private coaching or hitting sessions for a child. Submitting opens an email draft with the details filled in.</p>
+          <div class="contact-box">
+            <a href="tel:+18083666649">(808) 366-6649</a>
+            <a href="https://www.linkedin.com/in/reyn-miyagawa-8584701a6/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/reynmiyagawa/" target="_blank" rel="noreferrer">@reynmiyagawa</a>
+          </div>
+        </div>
+        <form class="inquiry-form" data-form="lesson">
+          <label>Parent name<input name="Parent name" autocomplete="name" required></label>
+          <label>Email<input name="Email" type="email" autocomplete="email" required></label>
+          <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+          <label>Child's age<input name="Child age" inputmode="numeric" required></label>
+          <label>Skill level<select name="Skill level" required><option value="">Select level</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option><option>Tournament player</option></select></label>
+          <label>Lesson type<select name="Lesson type" required><option value="">Select type</option><option>Private coaching</option><option>Hitting session</option><option>Racquet stringing</option><option>Not sure yet</option></select></label>
+          <label class="full">Preferred days and times<textarea name="Preferred days and times" rows="3" required></textarea></label>
+          <label class="full">Message<textarea name="Message" rows="4" placeholder="Goals, location preference, upcoming tournaments, or anything Reyn should know."></textarea></label>
+          <button class="button primary full" type="submit">Prepare lesson email</button>
+          <p class="form-note" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>Miyagawa Tennis</strong><p>Private tennis coaching, hitting sessions, and stringing in the Kaneohe and Honolulu area.</p></div>
+      <div class="footer-links"><a href="lesson-inquiry.html">Lesson inquiry</a><a href="partnerships.html">PR inquiry</a><a href="tel:+18083666649">(808) 366-6649</a></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

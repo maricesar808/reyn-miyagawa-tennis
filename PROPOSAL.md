@@ -10,6 +10,7 @@
 - A highlight area for photos, videos, achievements, or testimonials.
 - A services page that explains private lessons, group lessons, clinics, and other coaching options.
 - An inquiry form where people can request lessons and share their contact information, skill level, and availability.
+- A separate PR contact form where brands and companies can submit gear, sponsorship, and partnership inquiries.
 
 ## What I don't know yet:
 - What exact services and prices my coach wants to include.
