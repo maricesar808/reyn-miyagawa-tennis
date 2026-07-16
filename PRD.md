@@ -91,10 +91,10 @@ Purpose:
 - Let parents request private or hitting lessons for their child.
 
 Form fields:
-- Parent name.
+- Name.
 - Email address.
 - Phone number.
-- Child's age.
+- Age.
 - Child's skill level.
 - Lesson type.
 - Preferred days and times.
@@ -185,5 +185,4 @@ Possible design qualities:
 - Calendar availability.
 - Blog or training tips.
 - Player success stories.
-- Gear recommendations or affiliate links.
 - More advanced media gallery.

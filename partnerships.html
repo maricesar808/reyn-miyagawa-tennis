@@ -5,18 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Submit a partnership or PR inquiry for Miyagawa Tennis.">
     <title>Partnerships and PR | Miyagawa Tennis</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <div class="top-bar">Private coaching, hitting sessions, and stringing on Oahu</div>
+    <div class="top-bar">Private coaching, hitting sessions, and stringing in Honolulu, Hawaii</div>
     <header class="site-header" id="top">
       <a class="brand" href="index.html" aria-label="Miyagawa Tennis home">Miyagawa Tennis</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
       <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
         <a href="highlights.html">Highlights</a>
-        <a href="gear.html">Gear</a>
         <a href="partnerships.html" aria-current="page">PR</a>
         <a class="nav-cta" href="lesson-inquiry.html">Lesson Inquiry</a>
       </nav>
@@ -24,27 +25,39 @@
 
     <main>
       <section class="page-hero">
-        <p class="eyebrow">Partnerships and PR</p>
-        <h1>Gear, sponsorships, and collaborations.</h1>
+        <div class="page-hero-inner">
+          <p class="eyebrow">Partnerships and PR</p>
+          <h1>Gear, sponsorships, and collaborations.</h1>
+          <p>For tennis brands, community organizations, events, and media opportunities.</p>
+        </div>
       </section>
 
       <section class="section partnerships">
-        <form class="inquiry-form compact" data-form="partnership">
-          <label>Company name<input name="Company name" required></label>
-          <label>Contact name<input name="Contact name" autocomplete="name" required></label>
-          <label>Email<input name="Email" type="email" autocomplete="email" required></label>
-          <label>Website or social link<input name="Website or social link" type="url" placeholder="https://"></label>
-          <label>Product type<input name="Product type" placeholder="Racquets, shoes, strings, apparel"></label>
-          <label>Partnership idea<select name="Partnership idea"><option>Product send</option><option>Sponsorship</option><option>Affiliate</option><option>Event or clinic</option><option>Other</option></select></label>
-          <label class="full">Message<textarea name="Message" rows="4" required></textarea></label>
-          <button class="button primary full" type="submit">Prepare PR email</button>
-          <p class="form-note" role="status"></p>
-        </form>
+        <div class="partnership-layout">
+          <div class="partnership-copy">
+            <img src="images/partnerships photo.JPG" alt="Reyn Miyagawa at a tennis event">
+            <p class="eyebrow">Work with Reyn</p>
+            <h2>Build a thoughtful tennis partnership.</h2>
+            <p>Share your company, product, audience, and collaboration idea. Relevant opportunities can include product support, sponsorships, clinics, events, and media features.</p>
+          </div>
+          <form class="inquiry-form compact" data-form="partnership">
+            <div class="form-heading full"><p class="eyebrow">Partnership details</p><h2>Start a conversation</h2></div>
+            <label>Company name<input name="Company name" required></label>
+            <label>Contact name<input name="Contact name" autocomplete="name" required></label>
+            <label>Email<input name="Email" type="email" autocomplete="email" required></label>
+            <label>Website or social link<input name="Website or social link" type="url" placeholder="https://"></label>
+            <label>Product type<input name="Product type" placeholder="Racquets, shoes, strings, apparel"></label>
+            <label>Partnership idea<select name="Partnership idea"><option>Product send</option><option>Sponsorship</option><option>Affiliate</option><option>Event or clinic</option><option>Other</option></select></label>
+            <label class="full">Message<textarea name="Message" rows="4" required></textarea></label>
+            <button class="button primary full" type="submit">Prepare PR email</button>
+            <p class="form-note" role="status"></p>
+          </form>
+        </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div><strong>Miyagawa Tennis</strong><p>Private tennis coaching, hitting sessions, and stringing in the Kaneohe and Honolulu area.</p></div>
+      <div><strong>Miyagawa Tennis</strong><p>Private tennis coaching, hitting sessions, and stringing in Honolulu, Hawaii.</p></div>
       <div class="footer-links"><a href="lesson-inquiry.html">Lesson inquiry</a><a href="partnerships.html">PR inquiry</a><a href="tel:+18083666649">(808) 366-6649</a></div>
     </footer>
     <script src="script.js"></script>

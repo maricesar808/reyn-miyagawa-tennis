@@ -38,10 +38,9 @@ document.querySelectorAll("[data-form]").forEach((form) => {
       }
     }
 
-    const mailto = new URL("mailto:rmiyagawa5@gmail.com");
-    mailto.searchParams.set("subject", config.subject);
-    mailto.searchParams.set("body", lines.join("\n"));
-    window.location.href = mailto.toString();
+    const subject = encodeURIComponent(config.subject);
+    const body = encodeURIComponent(lines.join("\r\n"));
+    window.location.href = `mailto:rmiyagawa5@gmail.com?subject=${subject}&body=${body}`;
 
     const note = form.querySelector(".form-note");
     note.textContent = "Your email app should open with the inquiry details filled in.";

@@ -7,6 +7,8 @@
   --cream: #fbfaf7;
   --sage: #eef1ea;
   --white: #ffffff;
+  --max-width: 1240px;
+  --radius: 4px;
 }
 
 * {
@@ -22,8 +24,8 @@ body {
   color: var(--ink);
   background: var(--paper);
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 15px;
-  line-height: 1.45;
+  font-size: 16px;
+  line-height: 1.55;
 }
 
 img {
@@ -33,6 +35,15 @@ img {
 
 a {
   color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
 }
 
 .top-bar {
@@ -61,6 +72,7 @@ a {
 }
 
 .brand {
+  letter-spacing: 0.04em;
   font-size: 18px;
   font-weight: 700;
   text-decoration: none;
@@ -76,7 +88,10 @@ a {
 
 .primary-nav a {
   padding: 22px 0 20px;
-  font-size: 13px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
   text-decoration: none;
   border-bottom: 2px solid transparent;
 }
@@ -126,7 +141,7 @@ a {
   inset: 0;
   background:
     linear-gradient(180deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.52)),
-    url("https://miyagawatennis.weebly.com/uploads/1/1/7/5/11755169/img-2629.jpg") center 36% / cover;
+    url("images/main homepage photo.JPG") center 36% / cover;
 }
 
 .hero-content {
@@ -229,6 +244,12 @@ h1 {
   padding: clamp(54px, 7vw, 92px) clamp(18px, 5vw, 56px);
 }
 
+.content-shell,
+.page-hero-inner {
+  width: min(100%, var(--max-width));
+  margin: 0 auto;
+}
+
 .page-hero {
   padding: clamp(78px, 10vw, 132px) clamp(18px, 5vw, 56px) clamp(42px, 6vw, 76px);
   background: var(--cream);
@@ -242,8 +263,10 @@ h1 {
 
 .page-hero p:not(.eyebrow) {
   max-width: 680px;
+  margin-bottom: 0;
   color: var(--muted);
-  font-size: 17px;
+  font-size: clamp(17px, 1.8vw, 21px);
+  line-height: 1.55;
 }
 
 .intro-band {
@@ -259,10 +282,12 @@ h1 {
   padding: clamp(26px, 4vw, 42px);
   background: var(--cream);
   text-decoration: none;
+  transition: background 160ms ease, transform 160ms ease;
 }
 
 .intro-item:hover {
   background: var(--white);
+  transform: translateY(-2px);
 }
 
 .intro-item span,
@@ -295,6 +320,8 @@ h1 {
   grid-template-columns: minmax(0, 0.9fr) minmax(340px, 0.72fr);
   gap: clamp(34px, 6vw, 84px);
   align-items: start;
+  max-width: var(--max-width);
+  margin: 0 auto;
 }
 
 .section-copy h2,
@@ -309,6 +336,10 @@ h1 {
   max-width: 680px;
   font-size: 16px;
   line-height: 1.65;
+}
+
+.section-copy > p:not(.eyebrow) + p {
+  margin-top: 20px;
 }
 
 .text-link {
@@ -328,27 +359,48 @@ h1 {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
+  border-radius: var(--radius);
 }
 
 .quote-card {
-  padding: 20px 0 0;
-  border-top: 1px solid var(--line);
+  padding: 26px;
+  background: var(--sage);
+  border-left: 3px solid var(--ink);
 }
 
 .quote-card p {
   margin-bottom: 0;
-  font-size: 15px;
+  color: var(--ink);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.detail-list {
+  display: grid;
+  margin-top: 38px;
+  border-top: 1px solid var(--line);
+}
+
+.detail-list div {
+  display: grid;
+  grid-template-columns: minmax(100px, 0.3fr) 1fr;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.detail-list span {
+  color: var(--muted);
 }
 
 .services,
-.gear,
 .partnerships {
   background: var(--soft);
 }
 
 .section-heading {
   max-width: 980px;
-  margin-bottom: 32px;
+  margin-bottom: 42px;
 }
 
 .service-grid {
@@ -357,30 +409,40 @@ h1 {
   gap: 18px;
 }
 
-.service-card,
-.gear-card {
+.service-card {
   background: var(--white);
   border: 1px solid var(--line);
-}
-
-.service-card img {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
+  border-radius: var(--radius);
 }
 
 .service-card div {
-  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: clamp(24px, 3vw, 34px);
+}
+
+.service-card {
+  min-height: 360px;
 }
 
 .service-card h2,
 .service-card h3 {
-  margin-bottom: 10px;
-  font-size: 24px;
+  margin-bottom: 16px;
+  font-size: clamp(25px, 2.5vw, 34px);
+}
+
+.service-number {
+  margin-bottom: 48px;
+  color: #96928a;
+  font-size: 13px;
+  font-weight: 700;
 }
 
 .price {
+  margin-top: auto;
   margin-bottom: 0;
+  padding-top: 24px;
   color: var(--ink) !important;
   font-size: 13px;
   font-weight: 700;
@@ -393,7 +455,7 @@ h1 {
 .highlight-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(320px, 0.78fr);
-  gap: 18px;
+  gap: clamp(34px, 6vw, 80px);
   align-items: start;
 }
 
@@ -405,8 +467,8 @@ h1 {
 }
 
 .stats-board div {
-  min-height: 148px;
-  padding: 22px;
+  min-height: 180px;
+  padding: clamp(22px, 3vw, 34px);
   border-right: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
@@ -430,7 +492,15 @@ h1 {
   border-top: 1px solid var(--line);
 }
 
+.press-list .eyebrow {
+  padding: 20px 0 8px;
+  margin: 0;
+}
+
 .press-list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
   padding: 18px 0;
   border-bottom: 1px solid var(--line);
   font-weight: 700;
@@ -448,39 +518,49 @@ h1 {
   background: var(--line);
 }
 
+.media-strip.two-up {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .media-strip img {
   width: 100%;
   aspect-ratio: 1 / 0.78;
   object-fit: cover;
 }
 
-.gear-grid {
+.process-section {
+  background: var(--cream);
+}
+
+.process-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.gear-card {
-  display: grid;
-  align-content: space-between;
-  min-height: 330px;
-  padding: 26px;
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.gear-card img {
-  width: 100%;
-  height: 210px;
-  object-fit: contain;
-}
-
-.gear-card span {
-  display: block;
-  padding-top: 18px;
   border-top: 1px solid var(--line);
-  font-size: 14px;
-  font-weight: 700;
+  border-left: 1px solid var(--line);
+}
+
+.process-grid > div {
+  min-height: 240px;
+  padding: clamp(24px, 3vw, 36px);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.process-grid strong {
+  display: block;
+  margin-bottom: 48px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.process-grid h3 {
+  margin-bottom: 12px;
+  font-size: 25px;
+}
+
+.process-grid p {
+  margin-bottom: 0;
+  color: var(--muted);
 }
 
 .inquiry-section {
@@ -488,6 +568,41 @@ h1 {
   grid-template-columns: minmax(0, 0.78fr) minmax(0, 1fr);
   gap: clamp(34px, 6vw, 78px);
   align-items: start;
+}
+
+.inquiry-photo {
+  width: 100%;
+  margin-bottom: 28px;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.partnership-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.72fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: start;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.partnership-copy > img {
+  width: 100%;
+  margin-bottom: 30px;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.partnership-copy h2 {
+  margin-bottom: 16px;
+  font-size: clamp(30px, 4vw, 48px);
+}
+
+.partnership-copy > p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.7;
 }
 
 .contact-box {
@@ -507,10 +622,27 @@ h1 {
 .inquiry-form {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  padding: 24px;
+  gap: 20px 16px;
+  padding: clamp(22px, 3vw, 36px);
   background: var(--cream);
   border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.form-heading {
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.form-heading h2 {
+  margin-bottom: 6px;
+  font-size: clamp(28px, 3vw, 40px);
+}
+
+.form-heading p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 13px;
 }
 
 .cta-band {
@@ -536,7 +668,7 @@ label {
   display: grid;
   gap: 8px;
   color: var(--ink);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
 }
 
@@ -544,12 +676,12 @@ input,
 select,
 textarea {
   width: 100%;
-  min-height: 44px;
-  padding: 10px 11px;
+  min-height: 48px;
+  padding: 12px 13px;
   color: var(--ink);
   font: inherit;
   border: 1px solid #c9c5bd;
-  border-radius: 0;
+  border-radius: 2px;
   background: var(--white);
 }
 
@@ -580,7 +712,7 @@ textarea {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 28px;
-  padding: 36px clamp(18px, 5vw, 56px);
+  padding: 48px max(clamp(18px, 5vw, 56px), calc((100vw - var(--max-width)) / 2));
   background: var(--ink);
   color: var(--white);
 }
@@ -628,7 +760,10 @@ textarea {
     display: none;
     grid-template-columns: 1fr;
     gap: 0;
-    padding: 0 clamp(18px, 5vw, 40px);
+    max-height: calc(100vh - 58px);
+    padding: 8px clamp(18px, 5vw, 40px) 18px;
+    overflow-y: auto;
+    box-shadow: 0 16px 24px rgba(0, 0, 0, 0.08);
     background: var(--white);
     border-bottom: 1px solid var(--line);
   }
@@ -642,18 +777,33 @@ textarea {
     border-bottom: 1px solid var(--line);
   }
 
+  .primary-nav .nav-cta {
+    margin-top: 0;
+    padding: 16px 0;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+  }
+
   .intro-band,
   .service-grid,
-  .gear-grid,
   .media-strip,
   .split,
   .highlight-layout,
-  .inquiry-section {
+  .inquiry-section,
+  .partnership-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
     grid-template-columns: 1fr;
   }
 
   .portrait-stack {
     max-width: 560px;
+  }
+
+  .partnership-copy {
+    max-width: 680px;
   }
 }
 
@@ -675,14 +825,8 @@ textarea {
   }
 
   .hero {
-    min-height: 72svh;
+    min-height: 78svh;
     padding-top: 86px;
-  }
-
-  .hero-media {
-    background:
-      linear-gradient(180deg, rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.62)),
-      url("https://miyagawatennis.weebly.com/uploads/1/1/7/5/11755169/img-2629.jpg") 58% 36% / cover;
   }
 
   h1 {
@@ -723,9 +867,22 @@ textarea {
     font-size: clamp(31px, 10vw, 44px);
   }
 
-  .service-card img,
   .media-strip img {
     aspect-ratio: 4 / 3;
+  }
+
+  .service-card {
+    min-height: 300px;
+  }
+
+  .service-number,
+  .process-grid strong {
+    margin-bottom: 30px;
+  }
+
+  .detail-list div {
+    grid-template-columns: 1fr;
+    gap: 5px;
   }
 
   .inquiry-form {
