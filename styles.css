@@ -359,6 +359,7 @@ h1 {
 .testimonial-card > p {
   margin-bottom: 48px;
   font-size: clamp(20px, 2vw, 27px);
+  font-style: italic;
   line-height: 1.45;
 }
 

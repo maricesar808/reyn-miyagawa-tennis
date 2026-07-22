@@ -1,7 +1,7 @@
 ## What does this project do?
 
-This is a redesigned static multi-page website for Miyagawa Tennis, a private tennis coaching business serving Honolulu, Hawaii.
+This is a personal brand website for Miyagawa Tennis (Reyn Miyagawa), a private tennis coaching business in Honolulu, Hawaii.
 
 ## How do I use it? (link to live site)
 
-Open `index.html` in a browser, or run a small static server from this folder. The site includes separate pages for About, Services, Highlights, Lesson Inquiry, and PR/Partnerships.
+[Click here to access website](https://maricesar808.github.io/reyn-miyagawa-tennis/)
